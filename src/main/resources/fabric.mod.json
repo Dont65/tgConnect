@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "tgconnect",
+  "version": "1.1.0",
+  "name": "tgConnect",
+  "authors": ["Dont65"],
+  "license": "GPL-3.0-only",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dont65.tgconnect.TgConnect"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "tgconnect.mixins.json"
+  ]
+}

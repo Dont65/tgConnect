@@ -1,0 +1,8 @@
+.gradle/
+build/
+run/
+out/
+.idea/
+*.iml
+tgconnect.json
+tgoverlay.json
